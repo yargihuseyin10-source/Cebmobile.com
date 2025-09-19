@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yargı Cep</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="container nav">
+      <div class="logo">Yargı Cep</div>
+      <nav class="nav-links">
+        <a href="#home" data-i18n="nav_home">Ana Sayfa</a>
+        <a href="#about" data-i18n="nav_about">Hakkımızda</a>
+        <a href="#services" data-i18n="nav_services">Hizmetler</a>
+        <a href="#gallery" data-i18n="nav_gallery">Galeri</a>
+        <a href="#contact" data-i18n="nav_contact">İletişim</a>
+      </nav>
+      <select id="langSelect" class="lang-select">
+        <option value="tr" selected>TR</option>
+        <option value="en">EN</option>
+      </select>
+      <button id="themeToggle">🌓</button>
+    </div>
+  </header>
+  <!-- Sections -->
+  <section id="home">
+    <h1 data-i18n="site_title">Yargı Cep</h1>
+    <p data-i18n="home_sub">Yargı İletişim ile cihazlarınız için en iyi bakım, onarım ve satış hizmeti.</p>
+    <div id="typed-text"></div>
+  </section>
+  <section id="about">
+    <h2 data-i18n="about_title">Hakkımızda</h2>
+    <p data-i18n="about_desc">Yargı İletişim, telefon, tablet ve bilgisayar alanında uzman ekibiyle her zaman yanınızda.</p>
+  </section>
+  <section id="services">
+    <h2 data-i18n="services_title">Hizmetlerimiz</h2>
+    <div class="cards">
+      <div class="card tilt" data-i18n="card1_title">Telefon Onarımı</div>
+      <div class="card tilt" data-i18n="card2_title">Tablet Bakımı</div>
+      <div class="card tilt" data-i18n="card3_title">Bilgisayar Servisi</div>
+      <div class="card tilt" data-i18n="card4_title">Satış</div>
+    </div>
+  </section>
+  <section id="gallery">
+    <h2 data-i18n="gallery_title">Galeri</h2>
+    <div class="gallery-grid">
+      <img src="https://picsum.photos/seed/phone/400/300" alt="Telefon">
+      <img src="https://picsum.photos/seed/tablet/400/300" alt="Tablet">
+      <img src="https://picsum.photos/seed/computer/400/300" alt="Bilgisayar">
+    </div>
+  </section>
+  <section id="contact">
+    <h2 data-i18n="contact_title">İletişim</h2>
+    <p data-i18n="contact_desc">Bizimle iletişime geçin.</p>
+    <div>
+      <a href="https://instagram.com/hsyn_yarg42">Instagram</a>
+      <a href="https://facebook.com/Hüseyin.Yargı">Facebook</a>
+    </div>
+  </section>
+<script src="script.js"></script>
+</body>
+</html>

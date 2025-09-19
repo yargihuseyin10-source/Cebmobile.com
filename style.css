@@ -1,0 +1,13 @@
+
+:root{
+  --bg:#0b1020; --text:#e7e7f7; --accent:#6c5ce7; --card:#141a31;
+}
+body{margin:0; font-family:'Poppins',sans-serif; background:var(--bg); color:var(--text);}
+.header{display:flex; justify-content:space-between; align-items:center; padding:12px 20px; background:rgba(10,12,25,.85);}
+.nav-links a{margin:0 10px; text-decoration:none; color:var(--text);}
+.cards{display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:12px;}
+.card{padding:20px; border-radius:10px; background:var(--card); transition:transform .2s; cursor:pointer;}
+.card:hover{transform:translateY(-6px) scale(1.03);}
+.gallery-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:10px;}
+.gallery-grid img{width:100%; border-radius:8px;}
+.dark{background:#fff; color:#000;}
